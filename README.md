@@ -13,16 +13,19 @@ I enjoy building clean, responsive, and practical web applications with modern f
 
 ---
 
-## 🛠️ Skills
+## 🛠️ Skills & Technologies
 
 ### Languages & Frontend
-[![Skills](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,figma)](https://skillicons.dev)
+[![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,figma)](https://skillicons.dev)
+* **UI Libraries:** ShadCN UI, HeroUI, DaisyUI
 
-### Backend & Database
-[![Skills](https://skillicons.dev/icons?i=nodejs,express,mongodb)](https://skillicons.dev)
+### Backend, Database & Auth
+[![Backend](https://skillicons.dev/icons?i=nodejs,express,mongodb)](https://skillicons.dev)
+* **ODM & Architecture:** Mongoose, REST API Integration, Modular Pattern
+* **Auth & Payments:** Better Auth, Role-Based Access Control (RBAC), Stripe, SSLCommerz
 
 ### Tools & Deployment
-[![Skills](https://skillicons.dev/icons?i=git,github,vscode,vercel,netlify)](https://skillicons.dev)
+[![Tools](https://skillicons.dev/icons?i=git,github,vscode,vercel,netlify)](https://skillicons.dev)
 
 ---
 
@@ -30,7 +33,7 @@ I enjoy building clean, responsive, and practical web applications with modern f
 
 ### 🛒 Bazar Dor (বাজার দর)
 A responsive daily market price tracking web application built with **Next.js**, **TypeScript**, and **Tailwind CSS**.
-* **Live:** [Add your live link here]
+* **Live:** https://bazar-dor-zeta-three.vercel.app/
 * **Tech Stack:** Next.js, TypeScript, Tailwind CSS
 
 ### 💪 FitLog
