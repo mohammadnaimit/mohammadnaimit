@@ -13,12 +13,6 @@ I enjoy building clean, responsive, and practical web applications with modern f
 
 ---
 
-## Profile State
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=mohammadnaimit&theme=dark&ring=5865F2&fire=FF4655&currStreakNum=FF4655&border=30363D&background=0D1117)
-
----
-
 ## 🛠️ Skills & Technologies
 
 ### Languages & Frontend
