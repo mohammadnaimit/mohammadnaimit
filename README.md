@@ -13,6 +13,12 @@ I enjoy building clean, responsive, and practical web applications with modern f
 
 ---
 
+## 📊 Profile State
+
+![GitHub Streak](https://streak-stats.demolab.com?user=mohammadnaimit&theme=tokyonight&hide_border=true)
+
+---
+
 ## 🛠️ Skills & Technologies
 
 ### Languages & Frontend
