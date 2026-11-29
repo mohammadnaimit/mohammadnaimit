@@ -1,16 +1,23 @@
-## Hi there 👋
+### Hi there 👋, I'm Md. Shamim
 
-<!--
-**mohammadnaimit/mohammadnaimit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A **Full-Stack Web Developer** building end-to-end web applications with **Next.js, React, TypeScript, Node.js, Express.js, and MongoDB**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Full-Stack Tech Stack
+* **Frontend & UI:** HTML5, CSS3, Tailwind CSS, JavaScript (ES6+), TypeScript, React, Next.js (App Router), DaisyUI, HeroUI, Figma
+* **Backend & Database:** Node.js, Express.js, MongoDB, REST APIs, Authentication
+* **Tools & Deployment:** Git, GitHub, VS Code, Vercel, Netlify, Cloudflare Workers
+
+---
+
+### 🚀 What I Build & Focus On
+* Full-stack web apps with clean UI, authentication, and database integration
+* Responsive frontends, reusable components, and API-driven features
+* Practical, real-world web solutions with clean and maintainable code
+
+---
+
+### 📫 Connect with Me
+* **GitHub:** [github.com/mohammadnaimit](https://github.com/mohammadnaimit)
+* **LinkedIn:** *Add your LinkedIn profile link here*
