@@ -20,4 +20,4 @@ A **Full-Stack Web Developer** building end-to-end web applications with **Next.
 
 ### 📫 Connect with Me
 * **GitHub:** [github.com/mohammadnaimit](https://github.com/mohammadnaimit)
-* **LinkedIn:** *Add your LinkedIn profile link here*
+* **LinkedIn:** *[Add your LinkedIn profile link here](https://www.linkedin.com/in/mohammadnaimit/)*
